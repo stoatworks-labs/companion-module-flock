@@ -14,12 +14,12 @@ The [project page](https://stoatworks-labs.com/software/companion-flock/) has th
 
 ## Download
 
-**[v1.0.5](https://github.com/stoatworks-labs/companion-module-flock/releases/tag/v1.0.5)**
+**[v1.0.6](https://github.com/stoatworks-labs/companion-module-flock/releases/tag/v1.0.6)**
 
 This release contains:
 
-- [`companion-module-flock-pkg.tgz`](https://github.com/stoatworks-labs/companion-module-flock/releases/latest/download/companion-module-flock-pkg.tgz) — npm package, 25 KB
-- [`flock-1.0.5.tgz`](https://github.com/stoatworks-labs/companion-module-flock/releases/download/v1.0.5/flock-1.0.5.tgz) — npm package, 25 KB
+- [`companion-module-flock-pkg.tgz`](https://github.com/stoatworks-labs/companion-module-flock/releases/latest/download/companion-module-flock-pkg.tgz) — npm package, 26 KB
+- [`flock-1.0.6.tgz`](https://github.com/stoatworks-labs/companion-module-flock/releases/download/v1.0.6/flock-1.0.6.tgz) — npm package, 26 KB
 
 All builds, checksums and release notes: [github.com/stoatworks-labs/companion-module-flock/releases](https://github.com/stoatworks-labs/companion-module-flock/releases).
 
